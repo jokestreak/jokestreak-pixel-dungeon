@@ -62,4 +62,8 @@ public class ConfusionGas extends Blob {
 	public String tileDesc() {
 		return Messages.get(this, "desc");
 	}
+	@Override
+	public String tileDesc(int cell) {
+		return Messages.get(this, "desc") + " _Gas volume: " + (cur[cell]) + "_";
+	}
 }

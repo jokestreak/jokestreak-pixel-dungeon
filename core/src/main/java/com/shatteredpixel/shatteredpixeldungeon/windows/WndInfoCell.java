@@ -178,7 +178,12 @@ public class WndInfoCell extends Window {
 				if (desc.length() > 0) {
 					desc += "\n\n";
 				}
-				desc += blob.tileDesc();
+
+				if (blob.tileDesc(cell) == null) {
+					desc += blob.tileDesc();
+				} else {
+					desc += blob.tileDesc(cell);
+				}
 			}
 		}
 		

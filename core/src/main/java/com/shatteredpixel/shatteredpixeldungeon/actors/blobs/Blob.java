@@ -246,7 +246,10 @@ public class Blob extends Actor {
 	public String tileDesc() {
 		return null;
 	}
-	
+	public String tileDesc(int cell) {
+		return null;
+	}
+
 	public static<T extends Blob> T seed( int cell, int amount, Class<T> type ) {
 		return seed(cell, amount, type, Dungeon.level);
 	}

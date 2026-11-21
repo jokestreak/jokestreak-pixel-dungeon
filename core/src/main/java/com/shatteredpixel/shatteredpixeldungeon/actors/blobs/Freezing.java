@@ -103,6 +103,10 @@ public class Freezing extends Blob {
 	public String tileDesc() {
 		return Messages.get(this, "desc");
 	}
+	@Override
+	public String tileDesc(int cell) {
+		return Messages.get(this, "desc") + " _Turns left: " + (cur[cell]) + "_";
+	}
 	
 	//legacy functionality from before this was a proper blob. Returns true if this cell is visible
 	public static boolean affect( int cell ) {

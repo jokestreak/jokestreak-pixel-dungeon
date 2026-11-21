@@ -111,4 +111,9 @@ public class Web extends Blob {
 	public String tileDesc() {
 		return Messages.get(this, "desc");
 	}
+	@Override
+	public String tileDesc(int cell) {
+		return Messages.get(this, "desc") + " _Turns left: " + (cur[cell]) + "_";
+	}
 }
+

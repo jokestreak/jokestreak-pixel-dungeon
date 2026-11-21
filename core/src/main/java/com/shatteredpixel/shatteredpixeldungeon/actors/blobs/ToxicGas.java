@@ -66,6 +66,10 @@ public class ToxicGas extends Blob implements Hero.Doom {
 	public String tileDesc() {
 		return Messages.get(this, "desc");
 	}
+	@Override
+	public String tileDesc(int cell) {
+		return Messages.get(this, "desc") + " _Gas volume: " + (cur[cell]) + "_";
+	}
 	
 	@Override
 	public void onDeath() {

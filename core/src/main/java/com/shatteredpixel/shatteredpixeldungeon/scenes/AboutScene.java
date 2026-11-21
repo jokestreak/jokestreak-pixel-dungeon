@@ -70,8 +70,8 @@ public class AboutScene extends PixelScene {
 				"JOKESTREAK PIXEL DUNGEON",
 				Icons.INFO.get(),
 				"jokestreak",
-				null,
-				null);
+				"CLICK HERE TO GO TO MY GITHUB PAGE!!!!!\n U CAN FIND THE CHANGELOG HERE :)",
+				"https://github.com/jokestreak/jokestreak-pixel-dungeon/");
 		if (landscape()){
 			jokestreak.setRect((w - fullWidth)/2f - 6, insets.top + 26, 120, 0);
 		} else {

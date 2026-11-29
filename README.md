@@ -3,21 +3,33 @@
 Jokestreak Pixel Dungeon is a fork of [Shattered Pixel Dungeon](https://shatteredpixel.com/shatteredpd/). See shatteredREADME.md for Shattered's readme.
 
 # TODO
-
+- unlock everything by default
 - remove talents
 - replace duelist and cleric
-- gas QoL
+- finish testing special room solving items
+- improve gas visuals
+- improve necroskeleton visuals
+- replace waterskin with dew vial
+- add cursor setting
+
+# TODO BIG SCARY
 - merge enchants and curses
-- add setting to switch between shattered cursor, legacy cursor, system cursor
-- test special room solving items
-- give necroskeles better visuals
 - fix "go here" and "interact" right-click options
 
+# 0.0.3
+- WARRIOR ACTUALLY STARTS WITH POTION OF SHIELDING INSTEAD OF POTION OF HEALING, AS WAS INTENDED FOR 0.0.1
+- WARRIOR STARTS WITH SCROLL OF CHALLENGE INSTEAD OF SCROLL OF RAGE
+- MORE DISTINCT SPRITES FOR RINGS, BREWS AND ELIXIRS
+- WHEN (most) BLOBS ARE EXAMINED, SHOW TURNS REMAINING (GASES SHOW VOLUME INSTEAD)
+- IMPROVED ABOUTSCENE
+- IMPROVED DESCRIPTIONS OF MANY CONSUMABLE ITEMS TO INCLUDE TIME AND AREA OF EFFECT
+- DUELIST STARTS WITH NOISEMAKER
+- CLERIC STARTS WITH POTION OF CLEANSING AND HOLY BOMB
 # 0.0.2
 
 - ROGUE STARTS WITH POTION OF SHROUDING FOG INSTEAD OF POTION OF INVISIBILITY
 - MAGE ACTUALLY STARTS WITH SCROLL OF RECHARGING INSTEAD OF SCROLL OF UPGRADE, AS WAS INTENDED FOR 0.0.1
-- - HEROES START WITH BOMBS:
+- HEROES START WITH BOMBS:
 - - WARRIOR FROSTBOMB
 - - MAGE FIREBOMB
 - - ROGUE SMOKEBOMB
